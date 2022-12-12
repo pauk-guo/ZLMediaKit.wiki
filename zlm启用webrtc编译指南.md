@@ -41,7 +41,7 @@ cmake version 3.20.5
 
     ```shell
     #国内用户推荐从同步镜像网站gitee下载 
-    git clone --depth 1 https://gitee.com/xia-chu/ZLMediaKit
+    git clone --depth 1 https://gitee.com/pauk-guo/ZLMediaKit_Study
     cd ZLMediaKit
     #千万不要忘记执行这句命令
     git submodule update --init
@@ -89,7 +89,7 @@ rembBitRate=1000000
 ## 测试
 
 最新的zlmediakit源码自带有效的ssl证书`default.pem`,对应的域名是`default.zlmediakit.com`,该域名解析到的ip为`127.0.0.1`,用户在浏览器中打开 [https://default.zlmediakit.com/webrtc/](https://default.zlmediakit.com/webrtc/)即可开始测试。请先推流后，再测试播放。如果webrtc无法播放，
-请参考此[issue](https://github.com/ZLMediaKit/ZLMediaKit/issues/1277)
+请参考此[issue](https://github.com/pauk-guo/ZLMediaKit_Study/issues/1277)
 
 ## 问题解决
 
@@ -107,7 +107,7 @@ rembBitRate=1000000
 
   可以参考网友大神自制[这里](https://blog.csdn.net/byna11sina11/article/details/119786889)
 
-  还有[这里](https://github.com/ZLMediaKit/ZLMediaKit/issues/1081#issuecomment-910141630)
+  还有[这里](https://github.com/pauk-guo/ZLMediaKit_Study/issues/1081#issuecomment-910141630)
 ## Q And A(播放问题) ?
 - obs 推流 rtc 播放一卡一卡？
 

@@ -15,7 +15,7 @@ make -j$(nproc)
 ```
 
 ## 二、创建证书
-- 如果你还没购买域名，可以使用[自签名证书](https://github.com/ZLMediaKit/ZLMediaKit/wiki/%E7%94%9F%E6%88%90SSL%E8%87%AA%E7%AD%BE%E5%90%8D%E8%AF%81%E4%B9%A6%E5%B9%B6%E6%B5%8B%E8%AF%95)或zlmediakit自带默认证书`default.pem`测试。
+- 如果你还没购买域名，可以使用[自签名证书](https://github.com/pauk-guo/ZLMediaKit_Study/wiki/%E7%94%9F%E6%88%90SSL%E8%87%AA%E7%AD%BE%E5%90%8D%E8%AF%81%E4%B9%A6%E5%B9%B6%E6%B5%8B%E8%AF%95)或zlmediakit自带默认证书`default.pem`测试。
 
 - **如果你已经购买域名，以阿里云为例，你可以选择为您的域名申请免费证书：**
 

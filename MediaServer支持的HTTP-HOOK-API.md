@@ -25,7 +25,7 @@ on_rtp_server_timeout=https://127.0.0.1/index/hook/on_rtp_server_timeout
 
 如果是鉴权事件，且访问IP是`127.0.0.1`或者鉴权url参数与`admin_params`一致，那么会直接鉴权成功(不会触发鉴权web hook)。
 
-大家也可以参考此[issue](https://github.com/zlmediakit/ZLMediaKit/issues/71) 
+大家也可以参考此[issue](https://github.com/pauk-guo/ZLMediaKit_Study/issues/71) 
 
 ## 详解
 ### 1、enable :

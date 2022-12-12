@@ -1,6 +1,6 @@
 # 项目介绍
 
-[ZLMediaKit](https://github.com/xiongziliang/ZLMediaKit)是一套高性能的流媒体服务框架，目前支持rtmp/rtsp/hls/http-flv流媒体协议。该项目已支持linux、macos、windows、ios、android平台，支持的编码格式包括H264、AAC、H265（仅rtsp支持H265）;采用的模型是多线程IO多路复用非阻塞式编程(linux下采用epoll、其他平台采用select)。
+[ZLMediaKit](https://github.com/pauk-guo/ZLMediaKit_Study)是一套高性能的流媒体服务框架，目前支持rtmp/rtsp/hls/http-flv流媒体协议。该项目已支持linux、macos、windows、ios、android平台，支持的编码格式包括H264、AAC、H265（仅rtsp支持H265）;采用的模型是多线程IO多路复用非阻塞式编程(linux下采用epoll、其他平台采用select)。
     
 该框架基于C++11开发，避免使用裸指针，减少内存拷贝，代码精简可靠，并发性能优异，在linux平台下，单一进程即可充分利用多核CPU的优势；最大限度的榨干CPU、网卡性能；轻松达到万兆网卡性能极限。同时也能在高性能的同时，做到极低延时，画面秒开。
     
@@ -476,7 +476,7 @@ ZLMediaKit在针对该应用场景时，做了特别的优化；实现原理如�
 
 # 性能测试对比
 
-目前对ZLMediaKit做了一些性能测试，查看地址：[benchmark](https://github.com/xiongziliang/ZLMediaKit/blob/master/benchmark.md)
+目前对ZLMediaKit做了一些性能测试，查看地址：[benchmark](https://github.com/pauk-guo/ZLMediaKit_Study/blob/master/benchmark.md)
 
 在测试时发现，ZLMediaKit在负载比较低时,其单线程性能大概是SRS的50%，单条线程大概能支撑5K个播放器，导致这个性能差距的主要原因时由于采用本地轮回网络，网络状况为理想，那么sendmsg批量发送将不起优化左右；而SRS使用了合并写特性(就是缓存300毫秒左右的数据后一次性发送)，可以减少系统调用次数；如果负载比较高，以及真实网络环境下，ZLMediaKit单线程性能应该跟SRS差距更小，我们在测试报告中也能发现在客户端比较多时，ZLMediaKit单线程线程性能有比较大的提升。
 
@@ -484,7 +484,7 @@ ZLMediaKit在针对该应用场景时，做了特别的优化；实现原理如�
 
 # 项目地址
 
-目前ZLMediaKit已经开源，地址为：[ZLMediaKit](https://github.com/xiongziliang/ZLMediaKit)
+目前ZLMediaKit已经开源，地址为：[ZLMediaKit](https://github.com/pauk-guo/ZLMediaKit_Study)
 
 # QQ交流群
 

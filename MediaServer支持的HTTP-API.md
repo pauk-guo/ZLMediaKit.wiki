@@ -1,8 +1,8 @@
 ## 下载postman配置文件(可以在线测试restful api)
 
-[postman配置文件](https://github.com/xia-chu/ZLMediaKit/tree/master/postman)
+[postman配置文件](https://github.com/pauk-guo/ZLMediaKit_Study/tree/master/postman)
 
-由于接口更新频繁，在观看本文档的同时，请大家再使用postman核对测试接口，同时本文档可能有些接口有遗漏，你也可以参考[代码](https://github.com/xia-chu/ZLMediaKit/blob/master/server/WebApi.cpp#L261)
+由于接口更新频繁，在观看本文档的同时，请大家再使用postman核对测试接口，同时本文档可能有些接口有遗漏，你也可以参考[代码](https://github.com/pauk-guo/ZLMediaKit_Study/blob/master/server/WebApi.cpp#L261)
 
 
 ## API预览

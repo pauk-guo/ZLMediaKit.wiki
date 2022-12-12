@@ -1,5 +1,5 @@
 ## 概述
-在最近ZLMediaKit的一次提交中，我对rtsp服务器的性能做了一次[改进](https://github.com/xiongziliang/ZLMediaKit/commit/b169f94cce1ecbab50248f25ee3b33dd40602fe1),本次改进中，核心的思想是：
+在最近ZLMediaKit的一次提交中，我对rtsp服务器的性能做了一次[改进](https://github.com/pauk-guo/ZLMediaKit_Study/commit/b169f94cce1ecbab50248f25ee3b33dd40602fe1),本次改进中，核心的思想是：
 - **缓存时间戳相同的RTP包(意味着是同一帧数据)，作为一个数据包进行分发**。
 
 理论上，这样做可以大大**减少多线程分发时线程切换次数、多余发送逻辑代码的执行以及系统调用次数**，预期在不增加播放延时的情况下能大幅提高rtsp服务器的性能.
@@ -12,8 +12,8 @@
 - 编译器：gcc 5.4.0，开启Release编译(cmake -DCMAKE_BUILD_TYPE=Release)
 - malloc库：连接jemalloc
 - 网络： 127.0.0.1本地循环网络
-- 测试客户端：[test_benchmark](https://github.com/xiongziliang/ZLMediaKit/blob/master/tests/test_benchmark.cpp)
-- 测试服务器：[MediaServer](https://github.com/xiongziliang/ZLMediaKit/tree/master/server)
+- 测试客户端：[test_benchmark](https://github.com/pauk-guo/ZLMediaKit_Study/blob/master/tests/test_benchmark.cpp)
+- 测试服务器：[MediaServer](https://github.com/pauk-guo/ZLMediaKit_Study/tree/master/server)
 - 测试码流：4K H264的RTSP流，通过MP4 Rtsp点播实现，文件200秒，190MB,码流大概8Mb/s
 - 测试方法：通过test_benchmark播放500路RTSP 4K点播，总码流大概4Gb/s，分别测试新老版本的MediaServer的进程。
 

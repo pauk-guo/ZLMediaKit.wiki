@@ -35,7 +35,7 @@
   on_stream_none_reader=https://127.0.0.1/index/hook/on_stream_none_reader
   ```
 
-  > 提示: hook介绍[地址](https://github.com/zlmediakit/ZLMediaKit/wiki/MediaServer%E6%94%AF%E6%8C%81%E7%9A%84HTTP-HOOK-API#13on_stream_none_reader)
+  > 提示: hook介绍[地址](https://github.com/pauk-guo/ZLMediaKit_Study/wiki/MediaServer%E6%94%AF%E6%8C%81%E7%9A%84HTTP-HOOK-API#13on_stream_none_reader)
 
 ## 3、流未找到事件
 
@@ -53,7 +53,7 @@
   on_stream_not_found=https://127.0.0.1/index/hook/on_stream_not_found
   ```
 
-  > 提示: hook介绍[地址](https://github.com/zlmediakit/ZLMediaKit/wiki/MediaServer%E6%94%AF%E6%8C%81%E7%9A%84HTTP-HOOK-API#14on_stream_not_found)
+  > 提示: hook介绍[地址](https://github.com/pauk-guo/ZLMediaKit_Study/wiki/MediaServer%E6%94%AF%E6%8C%81%E7%9A%84HTTP-HOOK-API#14on_stream_not_found)
 
 
 ## 4、断连续推
